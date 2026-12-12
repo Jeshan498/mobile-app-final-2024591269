@@ -9,7 +9,7 @@ Recipe data comes from [TheMealDB](https://www.themealdb.com).
 | **Name** | Jeshan Koirala |
 | **Student ID** | 2024591269 |
 | **App name** | Jeshan's Kitchen |
-| **Flutter version** | Flutter 3.50.2 • channel stable |
+| **Flutter version** | Flutter 3.50.2 • channel stable • https://github.com/flutter/flutter.git |
 
 ## Screenshots
 
