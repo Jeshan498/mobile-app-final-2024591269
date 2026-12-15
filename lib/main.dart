@@ -1,4 +1,4 @@
-import 'package:material_ui/material_ui.dart';
+import 'package:flutter/material.dart';
 
 import 'screens/main_screen.dart';
 import 'utils/app_info.dart';
@@ -17,7 +17,7 @@ class RecipeApp extends StatefulWidget {
 class _RecipeAppState extends State<RecipeApp> {
   bool _isDarkMode = false;
 
-  static const Color seedColor = Colors.deepOrange;
+  static const Color seedColor = Colors.teal;
 
   void _toggleTheme() {
     setState(() => _isDarkMode = !_isDarkMode);
